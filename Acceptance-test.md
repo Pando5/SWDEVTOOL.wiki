@@ -1,5 +1,4 @@
 # Acceptance test
-[Acceptance test](https://docs.google.com/spreadsheets/d/1QAiOGJUl67q9giR7Mqzv42AXN6wt5dhEhMbgH5-aGP4/edit#gid=0)
 | Case No.   |	Case Name    |	Case Description   |	Input ค้นหา 'คณะ'  |	Input ค้นหา 'รอบรับสมัคร'   |	Input ค้นหา 'โครงการ'  |	Input ค้นหาหลักสูตร ไทย / นานาชาติ  |	Input คำค้นหาเพิ่มเติม |	Expected Result | Test Result |
 | ------ | -------- | ------ | ------ | ------ | ------ | ------ | ------ | ------- | ------- |
 | 1 | ค้นหาด้วยคณะ | ค้นหาโดยการเลือกคณะ | แพทยศาสตร์ | | | | |	แสดงรายชื่อหลักสูตรคณะแพทยศาสตร์ | pass |
